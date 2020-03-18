@@ -28,6 +28,8 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [Rōnin](https://github.com/tliron/ronin) is a straightforward but powerful build system based on Ninja and Python
 
+- [xmake](https://github.com/xmake-io/xmake) is a cross-platform build utility based on Lua `xmake project -k ninja`
+
 ## One-offs
 
 These links are to projects that have written their own custom ninja generation logic:
