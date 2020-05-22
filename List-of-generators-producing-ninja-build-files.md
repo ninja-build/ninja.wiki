@@ -4,7 +4,7 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [bfg9000](https://github.com/jimporter/bfg9000) is a cross-platform build configuration system with an emphasis on making it easy to define how to build your software. It converts a Python-based build script into the appropriate files for your underlying build system of choice (Make, Ninja, or MSBuild).
 
-- [Blade Build](https://github.com/chen3feng/blade-build) is a multilingual declarative build system. it used to use scons as the backend but got notable speed improvement after switching the backend to ninja.
+- [Blade Build](https://github.com/chen3feng/blade-build) is a powerful declarative multilingual build system. it used to use scons as the backend but got notable speed improvement after switching the backend to ninja.
 
 - [Blueprint](https://github.com/google/blueprint/) takes build descriptions written in Go and generates ninja files from them.
 
