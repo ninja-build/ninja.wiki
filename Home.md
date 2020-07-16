@@ -127,21 +127,7 @@ and run that directly on some representative input files.
 
 ## Coding guidelines
 
-Generally it's the [Google C++ coding style][], but in brief:
-
-* Function name are camelcase.
-* Member methods are camelcase, except for trivial getters which are
-  underscore separated.
-* Local variables are underscore separated.
-* Member variables are underscore separated and suffixed by an extra
-  underscore.
-* Two spaces indentation.
-* Opening braces is at the end of line.
-* Lines are 80 columns maximum.
-* All source files should have the Google Inc. license header.
-* To be safe, code should compile under `-std=c++98`. This isn't a hard requirement, but builds do need to work [with default GCC with default settings on Ubuntu 14.04](https://github.com/ninja-build/ninja/pull/1566#issuecomment-490452703).
-
-[Google C++ coding style]: https://google.github.io/styleguide/cppguide.html
+See https://github.com/ninja-build/ninja/blob/master/CONTRIBUTING.md
 
 ## Documentation
 
