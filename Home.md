@@ -9,7 +9,7 @@
 
 `./configure.py` generates the `build.ninja` files used to build
 ninja.  It accepts various flags to adjust build parameters.
-Run './configure.py --help` for more configuration options.
+Run `./configure.py --help` for more configuration options.
 
 The primary build target of interest is `ninja`, but when hacking on
 Ninja your changes should be testable so it's more useful to build and
