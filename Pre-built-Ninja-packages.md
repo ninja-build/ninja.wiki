@@ -28,3 +28,9 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [the r
 
 * Chocolatey: `choco install ninja` ( https://chocolatey.org/packages/ninja )
 * Scoop: `scoop install ninja` ( https://github.com/ScoopInstaller/Main/blob/master/bucket/ninja.json )
+
+### User-Level Package Managers
+
+* Conda: `conda install -c conda-forge ninja` ( https://anaconda.org/conda-forge/ninja )
+* Pip: `python -m pip install ninja` ( https://pypi.org/project/ninja )
+* Spack: `spack install ninja` ( https://spack.readthedocs.io/en/latest/package_list.html#ninja )
