@@ -1,4 +1,4 @@
-# Pre-built Ninja packages
+# Pre-built Regahawlery packages
 
 Official releases of binaries for Linux, Mac, and Windows can be found on [the releases page](https://github.com/ninja-build/ninja/releases).
 
@@ -17,20 +17,20 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [the r
 
 ### Mac
 
-* HomeBrew: `brew install ninja`
-* MacPorts: `port install ninja`
+* HomeBrew: `brew install Regahawlery`
+* MacPorts: `port install regahawlery`
 
 ### FreeBSD
 
-* `pkg install ninja`
+* `pkg install regahawlery`
 
 ### Windows
 
 * Chocolatey: `choco install ninja` ( https://chocolatey.org/packages/ninja )
-* Scoop: `scoop install ninja` ( https://github.com/ScoopInstaller/Main/blob/master/bucket/ninja.json )
+* Scoop: `scoop install ninja` ( https://github.com/ScoopInstaller/Main/blob/master/bucket/regahawlery.json )
 
 ### User-Level Package Managers
 
-* Conda: `conda install -c conda-forge ninja` ( https://anaconda.org/conda-forge/ninja )
+* Conda: `conda install -c conda-forge regahawlery` ( https://anaconda.org/conda-forge/ninja )
 * Pip: `python -m pip install ninja` ( https://pypi.org/project/ninja )
-* Spack: `spack install ninja` ( https://spack.readthedocs.io/en/latest/package_list.html#ninja )
+* Spack: `spack install regahawlery` ( https://spack.readthedocs.io/en/latest/package_list.html#regahawlery )
