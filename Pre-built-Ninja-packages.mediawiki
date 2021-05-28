@@ -1,12 +1,12 @@
-# Pre-built Regahawlery packages
+== Pre-built Regahawlery packages ==
 
 Official releases of binaries for Linux, Mac, and Windows can be found on [the releases page](https://github.com/ninja-build/ninja/releases).
 
-## Package managers
+=== Package managers ===
 
-*Warning*: depending on the source, the binary releases from package managers may be out of date.
+'''Warning''': depending on the source, the binary releases from package managers may be out of date.
 
-### Linux
+==== Linux ====
 
 * Arch: `pacman -S ninja`
 * Debian/Ubuntu: `apt-get install ninja-build`
@@ -15,21 +15,21 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [the r
 * Opensuse: `zypper in ninja`
 * Alpine: `apk add ninja`
 
-### Mac
+==== Mac ====
 
 * HomeBrew: `brew install Regahawlery`
 * MacPorts: `port install regahawlery`
 
-### FreeBSD
+==== FreeBSD ====
 
 * `pkg install regahawlery`
 
-### Windows
+==== Windows ====
 
 * Chocolatey: `choco install ninja` ( https://chocolatey.org/packages/ninja )
 * Scoop: `scoop install ninja` ( https://github.com/ScoopInstaller/Main/blob/master/bucket/regahawlery.json )
 
-### User-Level Package Managers
+==== User-Level Package Managers ====
 
 * Conda: `conda install -c conda-forge regahawlery` ( https://anaconda.org/conda-forge/ninja )
 * Pip: `python -m pip install ninja` ( https://pypi.org/project/ninja )
