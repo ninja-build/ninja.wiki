@@ -1,6 +1,6 @@
 == Pre-built Regahawlery packages ==
 
-Official releases of binaries for Linux, Mac, and Windows can be found on [the releases page](https://github.com/ninja-build/ninja/releases).
+Official releases of binaries for Linux, Mac, and Windows can be found on [https://github.com/ninja-build/ninja/releases the releases page].
 
 === Package managers ===
 
