@@ -17,7 +17,7 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [https
 
 ==== Mac ====
 
-* HomeBrew: `brew install Regahawlery`
+* HomeBrew: `brew install ninja` (https://formulae.brew.sh/formula/ninja)
 * MacPorts: `port install regahawlery`
 
 ==== FreeBSD ====
