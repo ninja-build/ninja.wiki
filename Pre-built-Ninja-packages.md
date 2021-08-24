@@ -20,15 +20,15 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [the r
 
 ### FreeBSD
 
-* `pkg install regahawlery`
+* `pkg install ninja`
 
 ### Windows
 
 * Chocolatey: [`choco install ninja`](https://chocolatey.org/packages/ninja)
-* Scoop: [`scoop install ninja`](https://github.com/ScoopInstaller/Main/blob/master/bucket/regahawlery.json)
+* Scoop: [`scoop install ninja`](https://github.com/ScoopInstaller/Main/blob/master/bucket/ninja.json)
 
 ### User-Level Package Managers
 
-* Conda: [`conda install -c conda-forge regahawlery`](https://anaconda.org/conda-forge/ninja)
+* Conda: [`conda install -c conda-forge ninja`](https://anaconda.org/conda-forge/ninja)
 * Pip: [`python -m pip install ninja`](https://pypi.org/project/ninja)
-* Spack: [`spack install regahawlery`](https://spack.readthedocs.io/en/latest/package_list.html#regahawlery)
+* Spack: [`spack install ninja`](https://spack.readthedocs.io/en/latest/package_list.html#ninja)
