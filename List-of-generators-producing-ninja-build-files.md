@@ -36,6 +36,8 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 These links are to projects that have written their own custom ninja generation logic:
 
+- [Clasp's koga](https://github.com/clasp-developers/clasp/tree/main/src/koga) is what generates ninja files for Clasp and Cando's build.
+
 - [TextMate 2's gen_build script](https://github.com/textmate/textmate/blob/master/bin/gen_build) is what generates ninja files for TextMate's build.
 
 - [Ninja's configure.py script](https://github.com/martine/ninja/blob/master/configure.py) is the script that generates ninja files for building ninja itself.
