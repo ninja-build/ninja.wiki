@@ -26,6 +26,8 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [Meson](http://mesonbuild.com/) is another general-purpose build system that generates Ninja scripts; to be precise, it uses Ninja as its default build generator.
 
+- [nimbus](https://git.sysrq.in/nimbus/about/) takes build descriptions written in NimScript and generates ninja files from them.
+
 - [pyrate](https://github.com/pyrate-build/pyrate-build) is a tool to generate ninja files for simple projects using a python based build configuration script
 
 - [Rōnin](https://github.com/tliron/ronin) is a straightforward but powerful build system based on Ninja and Python
