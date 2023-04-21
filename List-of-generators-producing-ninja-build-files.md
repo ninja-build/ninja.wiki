@@ -28,6 +28,8 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [nimbus](https://git.sysrq.in/nimbus/about/) takes build descriptions written in NimScript and generates ninja files from them.
 
+- [premake](https://premake.github.io/) is a general meta-build system. premake runs on most platforms, and can generate project files in many formats, including ninja with it module [premake-ninja](https://github.com/jimon/premake-ninja).
+
 - [pyrate](https://github.com/pyrate-build/pyrate-build) is a tool to generate ninja files for simple projects using a python based build configuration script
 
 - [Rōnin](https://github.com/tliron/ronin) is a straightforward but powerful build system based on Ninja and Python
