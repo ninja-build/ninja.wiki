@@ -6,30 +6,97 @@ Official releases of binaries for Linux, Mac, and Windows can be found on [the r
 
 ### Linux
 
-* Arch: [`pacman -S ninja`](https://archlinux.org/packages/?name=ninja)
-* Debian/Ubuntu: `apt-get install ninja-build`
-* Fedora: `dnf install ninja-build`
-* Gentoo: `emerge dev-util/ninja`
-* Opensuse: `zypper in ninja`
-* Alpine: `apk add ninja`
-* Void: `xbps-install -S ninja`
+* [Arch](https://archlinux.org/packages/?name=ninja): 
+
+```bash
+pacman -S ninja
+```
+
+* Debian/Ubuntu:
+ 
+```bash
+apt-get install ninja-build
+```
+
+* Fedora: 
+
+```bash
+dnf install ninja-build
+```
+* Gentoo: 
+
+```bash
+emerge dev-util/ninja
+```
+
+* Opensuse: 
+
+```bash
+zypper in ninja
+```
+
+* Alpine:
+ 
+```bash
+apk add ninja
+```
+
+* Void: 
+
+```bash
+xbps-install -S ninja
+```
 
 ### Mac
 
-* HomeBrew: [`brew install ninja`](https://formulae.brew.sh/formula/ninja)
-* MacPorts: [`port install ninja`](https://ports.macports.org/port/ninja/)
+* [HomeBrew](https://formulae.brew.sh/formula/ninja):
+
+```bash
+brew install ninja
+```
+
+* [MacPorts](https://ports.macports.org/port/ninja/):
+
+```bash
+port install ninja
+```
 
 ### FreeBSD
 
-* `pkg install ninja`
+```bash 
+pkg install ninja
+```
 
 ### Windows
 
-* Chocolatey: [`choco install ninja`](https://chocolatey.org/packages/ninja)
-* Scoop: [`scoop install ninja`](https://github.com/ScoopInstaller/Main/blob/master/bucket/ninja.json)
+* [Chocolatey](https://chocolatey.org/packages/ninja):
+
+```bash
+choco install ninja
+```
+
+* [Scoop](https://github.com/ScoopInstaller/Main/blob/master/bucket/ninja.json):
+
+```bash
+scoop install ninja
+```
 
 ### User-Level Package Managers
 
-* Conda: [`conda install -c conda-forge ninja`](https://anaconda.org/conda-forge/ninja)
-* Pip: [`python -m pip install ninja`](https://pypi.org/project/ninja)
-* Spack: [`spack install ninja`](https://spack.readthedocs.io/en/latest/package_list.html#ninja)
+* [Conda](https://anaconda.org/conda-forge/ninja):
+
+```bash
+conda install -c conda-forge ninja
+```
+
+* [Pip](https://pypi.org/project/ninja):
+
+```bash
+python -m pip install ninja
+```
+
+* [Spack](https://spack.readthedocs.io/en/latest/package_list.html#ninja): 
+
+```bash
+spack install ninja
+```
