@@ -69,6 +69,11 @@ pkg install ninja
 
 ### Windows
 
+* [WinGet](https://github.com/microsoft/winget-cli)
+```bash
+winget install Ninja-build.Ninja
+```
+
 * [Chocolatey](https://chocolatey.org/packages/ninja):
 
 ```bash
