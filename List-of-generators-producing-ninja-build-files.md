@@ -8,9 +8,9 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [Blade Build](https://github.com/chen3feng/blade-build) is a powerful declarative multilingual build system. it used to use scons as the backend but got notable speed improvement after switching the backend to ninja.
 
-- [Blueprint](https://github.com/google/blueprint/) takes build descriptions written in Go and generates ninja files from them.
+- [Blueprint](https://github.com/google/blueprint/) (archived) takes build descriptions written in Go and generates ninja files from them.
 
-- [BuildFox](https://github.com/beardsvibe/buildfox) is a minimalistic ninja generator with focus on less overhead and explicit configuration files. Plus it also generates IDE projects that use ninja as build system.
+- [BuildFox](https://github.com/beardsvibe/buildfox) (most recent in 2016) is a minimalistic ninja generator with focus on less overhead and explicit configuration files. Plus it also generates IDE projects that use ninja as build system.
 
 - [CMake](http://www.cmake.org/) is a general meta-build system. CMake runs on most platforms, and can generate project files in many formats, including ninja (use `-GNinja`).
 
@@ -32,9 +32,9 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [premake](https://premake.github.io/) is a general meta-build system. premake runs on most platforms, and can generate project files in many formats, including ninja with it module [premake-ninja](https://github.com/jimon/premake-ninja).
 
-- [pyrate](https://github.com/pyrate-build/pyrate-build) is a tool to generate ninja files for simple projects using a python based build configuration script
+- [pyrate](https://github.com/pyrate-build/pyrate-build) (most recent commit in 2016) is a tool to generate ninja files for simple projects using a python based build configuration script
 
-- [Rōnin](https://github.com/tliron/ronin) is a straightforward but powerful build system based on Ninja and Python
+- [Rōnin](https://github.com/tliron/ronin) (most recent commit in 2018) is a straightforward but powerful build system based on Ninja and Python
 
 - [xmake](https://github.com/xmake-io/xmake) is a cross-platform build utility based on Lua `xmake project -k ninja`
 
