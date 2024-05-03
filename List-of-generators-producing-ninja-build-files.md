@@ -10,7 +10,7 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 - [Blueprint](https://github.com/google/blueprint/) (archived) takes build descriptions written in Go and generates ninja files from them.
 
-- [BuildFox](https://github.com/beardsvibe/buildfox) (most recent in 2016) is a minimalistic ninja generator with focus on less overhead and explicit configuration files. Plus it also generates IDE projects that use ninja as build system.
+- [BuildFox](https://github.com/beardsvibe/buildfox) (most recent commit in 2016) is a minimalistic ninja generator with focus on less overhead and explicit configuration files. Plus it also generates IDE projects that use ninja as build system.
 
 - [CMake](http://www.cmake.org/) is a general meta-build system. CMake runs on most platforms, and can generate project files in many formats, including ninja (use `-GNinja`).
 
