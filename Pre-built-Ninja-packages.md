@@ -47,6 +47,8 @@ apk add ninja
 xbps-install -S ninja
 ```
 
+* [Nix/NixOS](https://search.nixos.org/packages?show=ninja&query=ninja)
+
 ### Mac
 
 * [HomeBrew](https://formulae.brew.sh/formula/ninja):
