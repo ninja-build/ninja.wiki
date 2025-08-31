@@ -26,7 +26,7 @@ dnf install ninja-build
 * Gentoo: 
 
 ```bash
-emerge dev-util/ninja
+emerge dev-build/ninja
 ```
 
 * Opensuse: 
