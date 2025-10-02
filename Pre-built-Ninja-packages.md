@@ -23,6 +23,20 @@ apt-get install ninja-build
 ```bash
 dnf install ninja-build
 ```
+
+* Rocky
+
+```bash
+dnf install dnf-plugins-core
+
+# Rocky 8
+dnf config-manager --set-enabled powertools
+# Rocky 9+
+dnf config-manager --set-enabled crb
+
+dnf install ninja-build
+```
+
 * Gentoo: 
 
 ```bash
