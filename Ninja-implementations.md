@@ -1,4 +1,4 @@
-There are several known re-implementations of ninja:
+* * > There are several known re-implementations of ninja:
 
 - **[llbuild](https://github.com/apple/swift-llbuild#ninja-build-support):** build system used by Xcode and the Swift Package Manager which can also build Ninja manifests
 - **[n2](https://github.com/evmar/n2):** n2, an alternative ninja implementation in Rust
