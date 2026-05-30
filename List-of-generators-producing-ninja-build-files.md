@@ -2,7 +2,7 @@ This page lists generators that can produce ninja files. Some of them are genera
 
 ## General Purpose
 
-- [Bang](https://github.com/CDSoft/bang) is a Ninja file generator written and scripted in [LuaX](https://github.com/CDSoft/luax). It implements Ninja primitives as a Lua DSL and adds some higher level functions (hybrid rule/build statements, help, clean and install targets, rule chains, functional programming...).
+- [Bang](https://codeberg.org/cdsoft/luax/src/branch/master/bang/doc/README.md) is a Ninja file generator written and scripted in [LuaX](https://codeberg.org/cdsoft/luax). It implements Ninja primitives as a Lua DSL and adds some higher level functions (hybrid rule/build statements, help, clean and install targets, rule chains, functional programming...).
 
 - [bfg9000](https://github.com/jimporter/bfg9000) is a cross-platform build configuration system with an emphasis on making it easy to define how to build your software. It converts a Python-based build script into the appropriate files for your underlying build system of choice (Make, Ninja, or MSBuild).
 
